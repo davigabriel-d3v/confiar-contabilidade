@@ -224,6 +224,32 @@ h2.split.in .w i{transform:none}
   *,*::before,*::after{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.01s!important}
   .rv{opacity:1;transform:none}
 }
+
+/* Alternância de tema claro/escuro */
+.theme-toggle{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border:1px solid var(--gold3);border-radius:50%;background:var(--panel);color:var(--gold1);cursor:pointer;transition:transform .2s ease,background .2s ease,border-color .2s ease}
+.theme-toggle:hover{transform:rotate(12deg);border-color:var(--gold2)}
+.theme-toggle svg{width:19px;height:19px;display:block}
+.theme-toggle .icon-sun{display:none}
+html[data-theme="light"] .theme-toggle .icon-moon{display:none}
+html[data-theme="light"] .theme-toggle .icon-sun{display:block}
+html[data-theme="light"]{color-scheme:light;--bg:#fff;--panel:#faf7ef;--line:rgba(116,91,43,.2);--ink:#282317;--mute:#746d60;--gold1:#946d27;--gold2:#b58a3b;--gold3:#dfc88f}
+html[data-theme="light"] body{background:#fff;color:var(--ink)}
+html[data-theme="light"] header.solid{background:rgba(255,255,255,.92);border-color:var(--line)}
+html[data-theme="light"] nav ul{background:rgba(255,255,255,.98)}
+html[data-theme="light"] .about,html[data-theme="light"] footer,html[data-theme="light"] .marquee,html[data-theme="light"] .save{background:var(--panel)}
+html[data-theme="light"] .svc{background:#fff}
+html[data-theme="light"] .svc:hover{background:var(--panel)}
+html[data-theme="light"] .contact{background:radial-gradient(700px circle at 50% 100%,rgba(181,138,59,.1),transparent 70%),#fff}
+html[data-theme="light"] .ccard,html[data-theme="light"] .box,html[data-theme="light"] .ck{background:#fffdf8}
+html[data-theme="light"] .modal{background:rgba(40,35,23,.42)}
+html[data-theme="light"] .ck{box-shadow:0 20px 60px rgba(58,44,17,.16)}
+html[data-theme="light"] .steps li::before{background:#fff}
+html[data-theme="light"] .fab .up{background:#fff;color:var(--gold1)}
+html[data-theme="light"] .credit a:hover{color:#6f501b}
+html[data-theme="light"] .credit .credit-btn:hover{color:#1a1203}
+html[data-theme="light"] input,html[data-theme="light"] textarea{color:var(--ink)}
+html[data-theme="light"] .gold-text{filter:saturate(.9)}
+
 </style>
 </head>
 <body>
@@ -235,6 +261,7 @@ h2.split.in .w i{transform:none}
       <li><a href="#servicos">Serviços</a></li><li><a href="/bio/">Bio profissional</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#metodo">Método</a></li><li><a href="#faq">Dúvidas</a></li><li><a href="#contato">Contato</a></li>
     </ul></nav>
     <a class="btn" href="#contato" data-form>Falar com a Confiar</a>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button>
     <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><i></i><i></i><i></i></button>
   </div>
 </header>
@@ -608,5 +635,29 @@ h2.split.in .w i{transform:none}
   });
 })();
 </script>
+
+<script>
+(() => {
+  const root=document.documentElement;
+  const button=document.getElementById('theme-toggle');
+  let theme='dark';
+  try { theme=localStorage.getItem('confiar-theme')||localStorage.getItem('confiar-bio-theme')||'dark'; } catch (_) {}
+  const apply=(value)=>{
+    const light=value==='light';
+    root.dataset.theme=light?'light':'dark';
+    button.setAttribute('aria-label',light?'Ativar tema escuro':'Ativar tema claro');
+    button.setAttribute('aria-pressed',String(light));
+    const meta=document.querySelector('meta[name="theme-color"]');
+    if(meta) meta.setAttribute('content',light?'#ffffff':'#000000');
+  };
+  apply(theme);
+  button.addEventListener('click',()=>{
+    const next=root.dataset.theme==='light'?'dark':'light';
+    apply(next);
+    try { localStorage.setItem('confiar-theme',next); } catch (_) {}
+  });
+})();
+</script>
+
 </body>
 </html>
