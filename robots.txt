@@ -1,0 +1,33 @@
+# Confiar Contabilidade — políticas de rastreamento
+# Pesquisa e descoberta: permitidas.
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# OpenAI: permite busca no ChatGPT e acesso iniciado pelo usuário.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# GPTBot é separado do robô de busca; bloqueado para sinalizar opt-out
+# do rastreamento destinado ao possível treinamento de modelos.
+User-agent: GPTBot
+Disallow: /
+
+# Google-Extended é um token de controle de uso (não um crawler separado).
+# Permitido para habilitar usos de grounding/IA do Google, além da Pesquisa.
+User-agent: Google-Extended
+Allow: /
+
+# Rastreador de busca da Perplexity.
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://confiar-contabilidade.vercel.app/sitemap.xml
