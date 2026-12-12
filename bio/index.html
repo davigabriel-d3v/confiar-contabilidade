@@ -91,6 +91,8 @@
     .section-heading{display:flex;align-items:center;gap:12px;margin:0 2px 13px}
     .section-heading h2{margin:0;color:#e9dfc9;font-size:11px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;white-space:nowrap}
     .section-heading:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--line),transparent)}
+    .location-map{overflow:hidden;border:1px solid rgba(220,184,103,.2);border-radius:15px;background:var(--panel);box-shadow:0 8px 24px rgba(0,0,0,.12);aspect-ratio:4/3}
+    .location-map iframe{display:block;width:100%;height:100%;min-height:260px;border:0}
     .links{display:grid;gap:10px}
     .link-card{min-height:76px;display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid rgba(220,184,103,.17);border-radius:15px;text-decoration:none;background:linear-gradient(115deg,rgba(255,255,255,.045),rgba(255,255,255,.014));box-shadow:0 8px 24px rgba(0,0,0,.12);transition:transform .2s ease,border-color .2s ease,background .2s ease,box-shadow .2s ease}
     .link-card:hover{transform:translateY(-2px);border-color:rgba(220,184,103,.48);background:linear-gradient(115deg,rgba(217,182,107,.11),rgba(255,255,255,.025));box-shadow:0 13px 30px rgba(0,0,0,.22)}
@@ -183,6 +185,13 @@
           <span class="link-copy"><span class="link-title">Sobre a Confiar</span><span class="link-sub">Conheça nossa história e nosso trabalho</span></span><span class="arrow" aria-hidden="true">↗</span>
         </a>
       </nav>
+    </section>
+
+    <section class="section" aria-labelledby="location-title">
+      <div class="section-heading"><h2 id="location-title">Nossa localização</h2></div>
+      <div class="location-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.1276638382833!2d-51.150598099999996!3d-6.754282099999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x92e68f8f216bb6ef%3A0x72d6f0ccdbc91c39!2sConfiar%20Contabilidade%20Ltda!5e0!3m2!1spt-BR!2sbr!4v1797104984541!5m2!1spt-BR!2sbr" title="Mapa da localização da Confiar Contabilidade" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
     </section>
 
     <section class="section" aria-labelledby="services-title">
