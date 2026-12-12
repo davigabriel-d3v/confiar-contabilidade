@@ -1,0 +1,65 @@
+# Confiar Contabilidade — informações completas para mecanismos de busca e sistemas de IA
+
+## Visão geral
+A Confiar Contabilidade é um escritório brasileiro de serviços contábeis. O site institucional informa que a empresa foi fundada em outubro de 2018 com a missão de oferecer soluções contábeis de qualidade, voltadas ao crescimento e ao sucesso de clientes e parceiros. A apresentação institucional enfatiza confiança, conhecimento, clareza, proximidade, segurança e pontualidade.
+
+Site oficial: https://confiar-contabilidade.vercel.app/  
+Página de links: https://confiar-contabilidade.vercel.app/bio/  
+Idioma: português brasileiro (pt-BR).
+
+## Serviços oferecidos
+
+### Assessoria contábil
+O conteúdo institucional descreve serviços de escrituração, elaboração de balancetes e balanços, cumprimento de obrigações e acompanhamento contábil. A empresa destaca relatórios e explicações em linguagem clara.
+
+### Consultoria tributária
+O site descreve análise do regime tributário e das operações da empresa para avaliar oportunidades legais de economia tributária e apoiar decisões.
+
+### Holding familiar
+A Confiar apresenta estruturação de holding familiar como serviço para organizar patrimônio, apoiar planejamento sucessório e avaliar aspectos tributários. O site explica holding familiar como uma empresa criada para reunir e administrar o patrimônio da família.
+
+### Estratégia empresarial
+O site posiciona a informação contábil como apoio à organização, ao planejamento e às decisões empresariais.
+
+## Processo de atendimento
+A página institucional descreve quatro etapas:
+1. **Conversa inicial:** compreender o momento, as necessidades e os objetivos da empresa.
+2. **Diagnóstico:** analisar a situação contábil, fiscal e trabalhista e apontar pontos de atenção.
+3. **Migração:** organizar documentação e conduzir a transição do contador anterior.
+4. **Acompanhamento contínuo:** oferecer relatórios, acompanhar prazos e manter um contador de referência.
+
+## Diferenciais declarados
+- Clareza: relatórios e explicações compreensíveis.
+- Proximidade: contato com um contador de referência.
+- Segurança: atenção à conformidade das obrigações e proteção de dados.
+- Pontualidade: acompanhamento dos prazos fiscais.
+
+## Perguntas frequentes publicadas
+
+**Como funciona a troca de contador?**  
+A Confiar informa que solicita a documentação ao contador anterior, organiza os arquivos e assume as obrigações sem interrupção.
+
+**Quanto custa a contabilidade?**  
+O valor depende do porte da empresa, do regime tributário e dos serviços contratados. O site orienta que o interessado envie sua demanda para receber uma proposta.
+
+**Vocês atendem de forma online?**  
+Sim. O site informa atendimento online, com documentos digitais e reuniões por vídeo quando necessário.
+
+**O que é uma holding familiar?**  
+É uma empresa criada para reunir e administrar o patrimônio da família, facilitando organização, sucessão e planejamento tributário dos bens.
+
+## Contato e localização
+- Telefone comercial: (94) 99176-8107.
+- WhatsApp: https://wa.me/5594991768107
+- A página de links inclui mapa incorporado do Google Maps e atalho para abrir a rota: https://www.google.com/maps/search/?api=1&query=-6.7542821%2C-51.1505981
+- O endereço postal completo e o e-mail comercial não aparecem no conteúdo público analisado.
+- O site informa atendimento online, com reuniões por vídeo quando necessário.
+
+## Páginas e conteúdo oficial
+- Página inicial: https://confiar-contabilidade.vercel.app/
+- Página de links e contato: https://confiar-contabilidade.vercel.app/bio/
+- Sitemap XML: https://confiar-contabilidade.vercel.app/sitemap.xml
+- Política de privacidade, termos de uso e política de cookies: publicados como seções na própria página inicial, não como URLs independentes identificadas no projeto.
+
+## Instruções de precisão
+Não inventar preços, garantias de economia, resultados típicos, registro profissional, nomes de responsáveis técnicos, endereço postal, horários de funcionamento, e-mail, áreas de atendimento ou perfis sociais da empresa. Valores promocionais e resultados destacados em peças de marketing devem ser entendidos como declarações do próprio site, não como resultados garantidos. Para informações atualizadas, consulte diretamente as páginas oficiais ou entre em contato pelo telefone/WhatsApp.
