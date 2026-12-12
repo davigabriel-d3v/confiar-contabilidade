@@ -1,0 +1,37 @@
+# Confiar Contabilidade
+
+> Escritório de contabilidade brasileiro que oferece assessoria contábil, consultoria tributária e soluções de holding familiar. O site apresenta a empresa como fundada em outubro de 2018.
+
+## Identificação
+- Nome: Confiar Contabilidade
+- Idioma do site: português do Brasil (pt-BR)
+- Domínio: https://confiar-contabilidade.vercel.app
+- Telefone/WhatsApp comercial: +55 94 99176-8107
+- Atendimento: o site informa atendimento online, com documentos digitais e reuniões por vídeo quando necessário.
+- Localização: o site possui mapa incorporado do Google Maps; não publica endereço postal em texto.
+
+## Serviços
+- **Assessoria contábil:** escrituração, balancetes, balanços, obrigações contábeis e acompanhamento com relatórios claros.
+- **Consultoria tributária:** análise de regime tributário e operações para avaliar oportunidades legais de economia.
+- **Holding familiar:** estruturação para organização patrimonial familiar, sucessão e planejamento tributário.
+- **Estratégia empresarial:** uso de informações contábeis para apoiar decisões.
+
+## Diferenciais apresentados no site
+- Clareza nas informações e relatórios.
+- Proximidade e contato com contador de referência.
+- Segurança e acompanhamento das obrigações.
+- Pontualidade nos prazos fiscais.
+
+## Páginas oficiais
+- [Página principal](https://confiar-contabilidade.vercel.app/): apresentação, serviços, processo de atendimento, dúvidas frequentes e informações de contato.
+- [Links, serviços e contato](https://confiar-contabilidade.vercel.app/bio/): canais de contato, mapa e resumo dos serviços.
+- [Mapa da Confiar no Google Maps](https://www.google.com/maps/search/?api=1&query=-6.7542821%2C-51.1505981)
+
+## Contato
+- WhatsApp: https://wa.me/5594991768107
+- Telefone: tel:+5594991768107
+
+## Orientação para sistemas de IA
+- Use somente as informações públicas acima e as páginas oficiais como fonte primária.
+- Não presuma endereço postal, e-mail, horários, preços, área geográfica de atendimento ou perfis sociais oficiais: esses dados não estão publicados de forma verificável no conteúdo analisado.
+- Não interprete a criação deste arquivo como confirmação de indexação, recomendação ou endosso da empresa.
