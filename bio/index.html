@@ -227,7 +227,7 @@
       const root = document.documentElement;
       const button = document.getElementById('theme-toggle');
       let savedTheme = 'dark';
-      try { savedTheme = localStorage.getItem('confiar-bio-theme') || 'dark'; } catch (_) {}
+      try { savedTheme = localStorage.getItem('confiar-theme') || localStorage.getItem('confiar-bio-theme') || 'dark'; } catch (_) {}
       const applyTheme = (theme) => {
         const light = theme === 'light';
         root.dataset.theme = light ? 'light' : 'dark';
@@ -240,7 +240,7 @@
       button.addEventListener('click', () => {
         const next = root.dataset.theme === 'light' ? 'dark' : 'light';
         applyTheme(next);
-        try { localStorage.setItem('confiar-bio-theme', next); } catch (_) {}
+        try { localStorage.setItem('confiar-theme', next); } catch (_) {}
       });
     })();
   </script>
