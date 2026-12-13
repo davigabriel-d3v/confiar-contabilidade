@@ -664,8 +664,10 @@ button.x{border-radius:999px}
   });
 
   var bar=document.getElementById('bar'),up=document.getElementById('up');
-  function prog(){var m=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(m>0?scrollY/m:0)+')';up.classList.toggle('show',scrollY>700)}
-  addEventListener('scroll',prog,{passive:true});prog();
+  function currentScroll(){return window.pageYOffset||document.documentElement.scrollTop||document.body.scrollTop||0}
+  function prog(){var y=currentScroll(),m=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(m>0?y/m:0)+')';up.classList.toggle('show',y>450)}
+  addEventListener('scroll',prog,{passive:true});addEventListener('resize',prog);prog();
+  up.addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});
 
   var bg=document.getElementById('burger'),ul=document.querySelector('nav ul');
   function menu(o){ul.classList.toggle('open',o);bg.classList.toggle('open',o);bg.setAttribute('aria-expanded',o)}
