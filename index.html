@@ -197,7 +197,7 @@ html[data-theme="light"] .team-section{background:radial-gradient(ellipse 42% 78
 .team-photo{flex:0 0 clamp(270px,34vw,510px);width:clamp(270px,34vw,510px);aspect-ratio:3/2;margin:0;display:flex;align-items:center;justify-content:center;overflow:hidden;border:2px solid #d4a53a;border-radius:5px;background:linear-gradient(135deg,#8a6417 0%,#d4a53a 38%,#f6dc8f 58%,#b98522 100%);box-shadow:0 0 0 1px rgba(212,165,58,.28),0 4px 18px rgba(0,0,0,.22)}
 .team-photo img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;transition:filter .5s;filter:saturate(.96)}
 .team-photo:hover img{filter:saturate(1.06)}
-.team-photo::after{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid rgba(212,165,58,.32);border-radius:4px}
+.team-photo::after{content:none}
 .team-note{text-align:center;color:var(--mute);font-size:14px;margin:24px 0 0}
 @keyframes team-marquee-right{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(max-width:700px){.team-section{padding:76px 0}.team-head{padding-inline:8px}.team-marquee-group{gap:12px;padding-right:12px}.team-photo{flex-basis:82vw;width:82vw;aspect-ratio:3/2}}
