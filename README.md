@@ -1,4 +1,4 @@
-Confiar Contabilidade
+**Confiar Contabilidade**
 
 Landing page institucional desenvolvida para apresentar os serviços da Confiar Contabilidade, fortalecer a presença digital da empresa e facilitar o contato com potenciais clientes.
 
